@@ -5,11 +5,11 @@
   "type": "commonjs",
   "main": "Server.js",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "start": "node Server.js"
+    "start": "node init && node Server.js"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.7",
